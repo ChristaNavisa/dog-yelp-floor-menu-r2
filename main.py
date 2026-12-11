@@ -1,9 +1,11 @@
+"""Write the dog's one-line Yelp review to the output directory."""
+
 import os
 
-LINE = (
-    "★★★★☆ He eats toast over the sink like a raccoon with rent; "
-    "crumbs land at dog height. Excellent floor menu, would lick again."
-)
+RATING = "★★★★☆"
+COMPLAINT = "He eats toast over the sink like a raccoon with rent"
+PAYOFF = "crumbs land at dog height. Excellent floor menu, would lick again."
+LINE = f"{RATING} {COMPLAINT}; {PAYOFF}"
 
 
 def main() -> None:
